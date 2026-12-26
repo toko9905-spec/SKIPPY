@@ -39,5 +39,5 @@ Our prototype is built with the following
 | Siah Yee Long      | @siahyeelong       | Frontend & UI |
 | Szander Brenner     | @SzanderB      | Hardware |
 | Kabir Gupta   | @kabirbg    | Full Stack |
-| Tochukwu Okonwko | @BSZTHEBEST99  | Frontend & UI |
+| Tochukwu Okonwko | @toko9905-spec  | Frontend & UI |
 | Joseph Downs  | @Jtime2   | Project Manager |
